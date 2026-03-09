@@ -1,8 +1,6 @@
-# SPA POC — Entry Manager
+# SPA POC
 
 A POC SPA with a Spring Boot backend and a React frontend.
-
----
 
 ### Backend
 
@@ -83,7 +81,7 @@ In production we would:
 - Store users in a database with hashed passwords
 - Add role-based authorization (`@PreAuthorize`)
 
-#### Validation — "Domain Leakage"
+### Validation — "Domain Leakage"
 
 This is a nuanced topic. There are two complementary validation layers:
 
@@ -121,7 +119,6 @@ MUI provides accessible, well-tested components (TextField, Table, Button, AppBa
 - Replace in-memory users db table + service layer eg. `UserService`
 - Move JWT secret to environment variable / secrets manager
 - Add refresh token endpoint
-- Add integration tests (`@SpringBootTest`, Testcontainers). Due to time constraints, the app doesn't have tests.
 - Add pagination to `GET /api/entries`
 - Configure Spring profiles (`dev` vs `prod`)
 - Replace H2 with eg PostgreSQL
